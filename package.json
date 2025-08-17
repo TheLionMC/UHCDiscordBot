@@ -1,0 +1,20 @@
+{
+  "name": "uhcdiscordbot",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TheLionMC/UHCDiscordBot.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/TheLionMC/UHCDiscordBot/issues"
+  },
+  "homepage": "https://github.com/TheLionMC/UHCDiscordBot#readme",
+  "description": ""
+}
